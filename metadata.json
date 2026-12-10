@@ -1,0 +1,6 @@
+{
+  "name": "SMART EXAM PRO",
+  "description": "Hệ thống Kiểm tra và Đánh giá Trực tuyến Toàn diện dành cho Học sinh THPT",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
